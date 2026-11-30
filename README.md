@@ -31,4 +31,4 @@ The following materials are being prepared for public release:
 
 ## Release Status
 
-Following recent updates and extensions to the experiments, the previous version of the code has been removed from this repository. The updated code and experimental materials are currently being organized and will be made publicly available in this repository as soon as possible.
+Following recent updates and extensions to the experiments, the previous version of the code has been removed from this repository. The updated code and experimental materials are currently being organized and will be made publicly available in this repository as soon as possible.  
